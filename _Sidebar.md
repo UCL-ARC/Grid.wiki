@@ -1,4 +1,7 @@
-[[Home|Home]]
+## [[Home|Home]]
 
-### RSE meetings notes
+## RSE meetings notes
 [[9 October 2024|9-october-2024]]
+
+## Project meetings notes
+[[6 September 2024|6-September-2024]]
