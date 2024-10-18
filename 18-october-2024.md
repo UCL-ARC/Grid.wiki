@@ -1,4 +1,5 @@
 Minuets:
+- Ed and others could not join, so only AM and MG attending.  Converted to RSE meeting this week.
 - AM working on automating build from Ed's script for GPU and CPU.
 - Reviewing grant application, initial tasks are for optimisation of CPU.  As such, decided to build for CPU and try to profile, which might be simpler than profiling on the GPU.
 - Tested compiler flags and configure options to build on CPU.
