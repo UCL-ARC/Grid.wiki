@@ -3,6 +3,8 @@
 ## RSE meetings notes
 [[9 October 2024|9-october-2024]]
 
+[[18 October 2024|18-october-2024]]
+
 ## Project meetings notes
 [[6 September 2024|6-September-2024]]
 
