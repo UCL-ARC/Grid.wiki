@@ -4,3 +4,4 @@ To ask:
 - What to do with the tests that don't run: modify build to not build them with the wrong options, merge it to upstream....?
 - What are the correct config + execution options for benchmarking (MPI partitioning, number of threads... `--grid` and `--mpi`)
 - tursa is GPU only - we're burning GPU time to look at CPUs!
+- What's the feeling about introducing some linting over the code (clang-format)?  
