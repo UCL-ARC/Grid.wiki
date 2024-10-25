@@ -1,7 +1,9 @@
 To ask:
 - Why does the documentation say it used only managed memory, when the code actually uses both managed and non-managed?
   - Docs out of date, don't worry about it. Non-managed is/should be used where needed.
-- **From profile: what are the small cuda kernels with lots of small data transfers called between the big kernel calls? Are those the ones that we want to optimise or just the big kernel?**
+- From profile: 
+  - To only profile kernels of interest, out of the gazillion `ApplyKernel`s: first run with `nsys`, note after which kernel invocation it starts being interested, and only profile those with `ncu`
+  - **What are the small cuda kernels with lots of small data transfers called between the big kernel calls? Are those the ones that we want to optimise or just the big kernel?**
 - What to do with the tests that don't run: modify build to not build them with the wrong options, merge it to upstream....?
   - If you enable back mobius, tests build, so do that (still use Ed's patch). Also pull latest `develop` from GRID repo.
   - Some tests fail, differently on MG's machine and tursa - on CPU only. Look into more detail on tursa once we get some CPU nodes (see below), and report any tests that fail but are not relevant to us upstream.
