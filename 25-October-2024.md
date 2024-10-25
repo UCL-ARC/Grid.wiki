@@ -8,8 +8,8 @@ To ask:
   - If you enable back mobius, tests build, so do that (still use Ed's patch). Also pull latest `develop` from GRID repo.
   - Some tests fail, differently on MG's machine and tursa - on CPU only. Look into more detail on tursa once we get some CPU nodes (see below), and report any tests that fail but are not relevant to us upstream.
   - Also look at the [teamcity CI](https://ci.dev.dirac.ed.ac.uk/project/GridBasedSoftware_Grid?mode=builds#all-projects). Login as guest.
-  - TODO: run `make check` on GPU as well
-- What are the correct config + execution options for benchmarking (MPI partitioning, number of threads... `--grid` and `--mpi` )
+  - TODO: MG to run `make check` on GPU as well
+- **What are the correct config + execution options for benchmarking (MPI partitioning, number of threads... `--grid` and `--mpi` )?**
   - `--grid` = number of sites in each dimension. `--mpi` = number of MPI ranks per dimension
 - How does the threading work?
   - It's in a macro in threads.h. Can't have a `#pragma` in a macro, so cannot grep for it... How to use: specify `OMP_NUMBER_OF_THREADS` before run. 
