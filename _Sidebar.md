@@ -16,5 +16,5 @@
 
 [[22 November 2024|22-november-2024]]
 
-## Source code notes
+## Other notes
 [[Step through test case with Ed|10-october-2024]]
