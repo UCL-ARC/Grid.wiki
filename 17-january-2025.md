@@ -1,0 +1,13 @@
+- Clarification on which tests, parameters, and on what hardware specs we need to produce performance results, in order for the optimisation in [PR 16](https://github.com/UCL-ARC/Grid/pull/16) to be submitted/accepted upstream.
+  - Single GPU (== single node), Nc=3, also CPU
+  - **TODO:** EB to send specific tests and their configurations
+- Cannot go further with optimising `update_field` without too much work
+- Fixed build to produce nvtx profiles - PR to upstream submitted
+- `update_P` part of gauge actions contains many un-understandable data movement / Understanding data movement in general
+  - Potential optimisation from Peter to consolidate single-dimensional cshift, should ask him
+  - If you want a single index read/write, use peek/pokeIndex. If you’ll need access to the memory for longer/more stuff, use autoview directly => suspicious that one would use peeks/pokes inside a loop…
+  - What does autoview (and peek/poke) mean in terms of memory movements? -> **TODO:** RH to investigate and get back
+  - Memory management should be done by GRID efficiently and automatically. I.e. if something is already on GPU, autoview will find it instead of recreating it (if it’s not evicted yet, of course). This should also be the case for peek/poke, but need to check -> **TODO:** RH to verify this suspicion
+- Problem for Ndim>3 (so SU(4) and Sp(4)): too many arguments in kernel, crashes due to internal nvidia limit. It’s been overcome in some (eg. propagator-propagator ?), but not in others (eg. scalar-propagator ?). RH is trying to track it down in code… (something called by `lambda_apply`)
+- The way the GPU dimensions are exposed to the user is not helpful - **MG please add detail...**
+- AM created some nice profiles on cosma8: linaroForge works nicer in connecting to the source code, verified that time is spent on the exp -> can we get  LinaroForge on tursa? **TODOD:** IC to ask Alastair...
