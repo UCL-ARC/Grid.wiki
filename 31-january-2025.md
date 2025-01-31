@@ -3,4 +3,5 @@
   - **TODO MG**: merge branch to local develop, open clean branch without patches, open PR from that branch to upstream
 - Created profiles on Tursa, wasteful memory transfers to GPU are still there. So it looks worth it to change how cshift is called/data transfered.
   - **TODO MG**: Sanity check: comment out cshift and see if little memory transfers still happen (verify it's the cshift to blame)
+  - Advice: use custom memory manager to fish out relevant lines from report, and correlate with nvtx.
 - **TODO RH**: Can we get the Teamcity CI configuration, so that we can run the same tests locally?
