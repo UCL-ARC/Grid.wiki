@@ -1,0 +1,6 @@
+- Opening PR for gauge_deriv optimisation:
+  - TODO MA: run also `hmc/Test_hmc_WilsonFermionGauge.cc` with same configuration, to verify performance before opening PR.
+  - TODO MG: merge branch to local develop, open clean branch without patches, open PR from that branch to upstream
+- Created profiles on Tursa, wasteful memory transfers to GPU are still there. So it looks worth it to change how cshift is called/data transfered.
+  - TODO MG: Sanity check: comment out cshift and see if little memory transfers still happen (verify it's the cshift to blame)
+- TODO RH: Can we get the Teamcity CI configuration, so that we can run the same tests locally?
