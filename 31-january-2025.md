@@ -1,7 +1,8 @@
 - Opening PR for gauge_deriv optimisation:
   - **TODO MA**: run also `hmc/Test_hmc_WilsonFermionGauge.cc` with same configuration, to verify performance before opening PR.
-  - **TODO MG**: merge branch to local develop, open clean branch without patches, open PR from that branch to upstream
+  - **TODO MG**: merge branch to local develop, open clean branch without patches, open PR from that branch to upstream. Wait for EB to open his PR upstream for fixing WilsonFLow, so that we can refer to it.
+  - Request review from RH on local repo (and upstream? :) ) (GH name: RChrHill)
 - Created profiles on Tursa, wasteful memory transfers to GPU are still there. So it looks worth it to change how cshift is called/data transfered.
   - **TODO MG**: Sanity check: comment out cshift and see if little memory transfers still happen (verify it's the cshift to blame)
-  - Advice: use custom memory manager to fish out relevant lines from report, and correlate with nvtx.
+  - Advice: use custom memory manager to fish out relevant lines from report, and correlate with nvtx. Wrap cshifts in it.
 - **TODO RH**: Can we get the Teamcity CI configuration, so that we can run the same tests locally?
