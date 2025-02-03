@@ -8,3 +8,6 @@ More details, including some semi-failed muProf profiles, in [issue #4](https://
 - 8x8x8x8 grid, 8 threads: `/home/dp208/dp208/shared/RAC16/pgda002/gd_tursa-gnu_seq-001_sp2n-8.8.8.8-1.1.1.1_def01/build/tests/sp2n/pgda002_gd_tursa-gnu_seq-008_sp2n-8.8.8.8-1.1.1.1_ivcha04`
 - 16x16x16x16 grid, 1 thread: `/home/dp208/dp208/shared/RAC16/pgda002/gd_tursa-gnu_seq-001_sp2n-8.8.8.8-1.1.1.1_def01/build/tests/sp2n/pgda002_gd_tursa-gnu_seq-001_sp2n-16.16.16.16-1.1.1.1_ivchb04`
 - 16x16x16x16 grid, 8 threads: `/home/dp208/dp208/shared/RAC16/pgda002/gd_tursa-gnu_seq-001_sp2n-8.8.8.8-1.1.1.1_def01/build/tests/sp2n/pgda002_gd_tursa-gnu_seq-008_sp2n-16.16.16.16-1.1.1.1_ivchb04`
+- For SU(3) - `test/hmc/Test_hmc_WilsonFermionGauge.cc`:
+  - `develop` branch: `/home/dp208/dp208/shared/RAC16/pgda003/gd_tursa-gnu_seq-001_su3-8.8.8.8-1.1.1.1_def01/build/tests/hmc/pgda003_gd_tursa-gnu_seq-001_su3-16.16.16.16-1.1.1.1_ivchb01`
+  - `gague_actions_deriv` branch: `/home/dp208/dp208/shared/RAC16/pgda004/gd_tursa-gnu_seq-001_su3-8.8.8.8-1.1.1.1_def01/build/tests/hmc/pgda004_gd_tursa-gnu_seq-001_su3-16.16.16.16-1.1.1.1_ivchb01`
