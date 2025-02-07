@@ -1,1 +1,2 @@
 - [CPU threading scaling/benchmarking study](https://github.com/UCL-ARC/Grid/issues/10)
+- [SU(3) vs Sp(2n)](https://github.com/UCL-ARC/Grid/issues/14)
